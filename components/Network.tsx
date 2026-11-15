@@ -126,7 +126,7 @@ export default function Network() {
 </svg>
 </span>
 <span style={{ fontWeight: "500", fontSize: "15px", lineHeight: "1.3" }}>
-{"[มหาวิทยาลัยที่ 6]"}
+{"มหาวิทยาลัยเซนต์จอห์น"}
 </span>
 </div>
 </div>

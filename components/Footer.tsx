@@ -59,7 +59,7 @@ export default function Footer({ about }: { about: About }) {
 <a href="/vbac_next/loan">
 {"กองทุน กยศ."}
 </a>
-<a href="#payment">
+<a href="/vbac_next/payment">
 {"ช่องทางชำระเงิน"}
 </a>
 <a href="#visit">

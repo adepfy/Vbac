@@ -43,7 +43,7 @@ export default function Showcase() {
 {"High Vocational"}
 </span>
 </a>
-<a href="#scholarship" className="card" style={{ background: ACCENT, color: "#FFFFFF", borderRadius: "20px", padding: "18px 12px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "8px", textAlign: "center", minHeight: "120px" }}>
+<a href="/vbac_next/scholarship" className="card" style={{ background: ACCENT, color: "#FFFFFF", borderRadius: "20px", padding: "18px 12px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "8px", textAlign: "center", minHeight: "120px" }}>
 <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
 <path d="M12 3l9 5-9 5-9-5 9-5z" />
 <path d="M7 10.5v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5" />
@@ -67,7 +67,7 @@ export default function Showcase() {
 {"Student Loan"}
 </span>
 </a>
-<a href="#brochure" className="card" style={{ background: "#FFC21A", color: "#120A0B", borderRadius: "20px", padding: "18px 12px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "8px", textAlign: "center", minHeight: "120px" }}>
+<a href="/vbac_next/brochure" className="card" style={{ background: "#FFC21A", color: "#120A0B", borderRadius: "20px", padding: "18px 12px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "8px", textAlign: "center", minHeight: "120px" }}>
 <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
 <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />
 </svg>
@@ -78,7 +78,7 @@ export default function Showcase() {
 {"Download"}
 </span>
 </a>
-<a href="#payment" className="card" style={{ background: ACCENT, color: "#FFFFFF", borderRadius: "20px", padding: "18px 12px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "8px", textAlign: "center", minHeight: "120px" }}>
+<a href="/vbac_next/payment" className="card" style={{ background: ACCENT, color: "#FFFFFF", borderRadius: "20px", padding: "18px 12px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "8px", textAlign: "center", minHeight: "120px" }}>
 <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
 <rect x="3" y="5" width="18" height="14" rx="2" />
 <path d="M3 10h18M7 15h4" />

@@ -476,3 +476,78 @@ html{scroll-behavior:smooth}
 .pg-others a{--pc:#C8102E;display:flex;flex-direction:column;gap:8px;background:#FFFFFF;border:1px solid #F0DCDA;border-left:6px solid var(--pc);border-radius:18px;padding:14px 16px}
 .pg-others strong{font-size:16px}
 @media (max-width:560px){.pg-card{min-height:250px}.pg-card strong{margin-top:36px}.pg-learn{padding:22px}.pg-gallery{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- ปุ่มคัดลอก ---------- */
+.cp-btn{height:38px;padding:0 16px;border-radius:999px;border:2px solid #C8102E;background:#FFFFFF;color:#C8102E;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:background .2s,color .2s}
+.cp-btn:hover{background:#C8102E;color:#FFFFFF}
+.cp-done{background:#15803D;border-color:#15803D;color:#FFFFFF}
+
+/* ---------- หน้าชำระเงิน (/payment) ---------- */
+.pay-top{display:flex;flex-wrap:wrap;gap:16px;align-items:stretch}
+.pay-card{flex:2 1 460px;min-width:0;border-radius:30px;background:linear-gradient(135deg,#1A2A6C 0%,#0E5BD8 55%,#F4801F 140%);color:#FFFFFF;padding:30px 32px;display:flex;flex-direction:column;gap:22px;box-shadow:0 24px 50px -24px rgba(14,40,120,.6)}
+.pay-card-head{display:flex;align-items:center;gap:14px}
+.pay-card-head img{width:64px;height:64px;border-radius:16px;background:#FFFFFF;object-fit:contain;padding:4px;box-sizing:border-box}
+.pay-card-head div{display:flex;flex-direction:column;gap:2px}
+.pay-card-head strong{font-size:20px}
+.pay-card-head span{font-size:15px;color:rgba(255,255,255,.85)}
+.pay-number>span,.pay-name>span{display:block;font-size:14px;color:rgba(255,255,255,.8);margin-bottom:4px}
+.pay-number>div{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.pay-number strong{font-size:clamp(30px,4.2vw,44px);letter-spacing:.04em;font-weight:700;font-variant-numeric:tabular-nums}
+.pay-number .cp-btn{border-color:#FFFFFF;background:rgba(255,255,255,.12);color:#FFFFFF}
+.pay-number .cp-btn:hover{background:#FFFFFF;color:#0E3A9A}
+.pay-number .cp-done{background:#15803D;border-color:#15803D}
+.pay-name strong{font-size:18px;font-weight:600}
+.pay-warn{flex:1 1 280px;min-width:0;border-radius:30px;border:2px solid #FFC21A;background:#FFF8E1;padding:26px;display:flex;gap:14px;align-items:flex-start}
+.pay-warn-icon{width:44px;height:44px;flex-shrink:0;border-radius:999px;background:#FFC21A;color:#120A0B;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px}
+.pay-warn strong{display:block;font-size:18px;margin-bottom:6px}
+.pay-warn p{margin:0;font-size:15px;line-height:1.7;color:#4A403C}
+.pay-ways{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.pay-ways li{background:#FFFFFF;border:1px solid #F3D3D8;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.pay-ways strong{font-size:18px}
+.pay-ways p{margin:0;font-size:15px;line-height:1.7;color:#4A403C;overflow-wrap:anywhere}
+.pay-ways a{color:#C8102E;font-weight:600}
+
+/* ---------- หน้าโบรชัวร์ (/brochure) ---------- */
+.br-section{padding-top:48px}
+.br-viewer{outline:none;max-width:1000px;margin:0 auto}
+.br-viewer:focus-visible .br-stage{box-shadow:0 0 0 4px #FFC21A}
+.br-stage{position:relative;border-radius:24px;overflow:hidden;background:#120A0B;aspect-ratio:16/9;box-shadow:0 24px 50px -24px rgba(18,10,11,.55);touch-action:pan-y}
+.br-stage img{width:100%;height:100%;object-fit:contain;display:block}
+.br-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:999px;border:0;background:rgba(255,255,255,.92);color:#C8102E;font-size:34px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding-bottom:4px;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}
+.br-nav:hover{background:#C8102E;color:#FFFFFF}
+.br-prev{left:14px}.br-next{right:14px}
+.br-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:12px 4px;font-size:15px;font-weight:600}
+.br-bar a{color:#C8102E}
+.br-thumbs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:thin}
+.br-thumbs button{flex:0 0 112px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:3px solid transparent;padding:0;background:#120A0B;cursor:pointer;opacity:.6;transition:opacity .2s,border-color .2s}
+.br-thumbs button:hover{opacity:1}
+.br-thumbs .br-on{border-color:#C8102E;opacity:1}
+.br-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:560px){.br-nav{width:40px;height:40px;font-size:26px}.br-prev{left:6px}.br-next{right:6px}.br-stage{border-radius:14px}.br-thumbs button{flex-basis:84px}}
+
+/* ---------- หน้าความร่วมมือ (/mou) ---------- */
+.mou-lead{max-width:860px;margin:0 0 24px}
+.mou-goal{font-size:15px;line-height:1.7;color:#4A403C}
+.mou-actions{margin-top:22px}
+.mou-logos{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.mou-logos li{background:#FFFFFF;border:1px solid #F0DCDA;border-radius:20px;padding:16px 12px 12px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.mou-logos img{width:100%;height:84px;object-fit:contain}
+.mou-logos span{font-size:13px;line-height:1.35;color:#4A403C}
+.mou-photos{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;align-items:start}
+.mou-photos a{display:block;border-radius:20px;overflow:hidden;border:1px solid #F0DCDA;background:#FFFFFF}
+.mou-photos img{width:100%;height:auto;display:block}
+
+/* ---------- หน้าทุนการศึกษา (/scholarship) ---------- */
+.sc-grid{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.sc-card{background:#FFFFFF;border:1px solid #F0DCDA;border-radius:26px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.sc-card h3{margin:0;font-size:20px;line-height:1.35}
+.sc-card p{margin:0;font-size:15px;line-height:1.7;color:#4A403C;flex:1}
+.sc-card a{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#C8102E}
+.sc-tag{align-self:flex-start;font-size:13px;font-weight:600;border-radius:999px;padding:4px 12px;background:#FDEEEF;color:#C8102E}
+.sc-hot{background:#C8102E;border-color:#C8102E;color:#FFFFFF;box-shadow:0 24px 50px -24px rgba(120,10,25,.55)}
+.sc-hot p{color:#FFE4E8}
+.sc-hot a{color:#FFC21A}
+.sc-hot .sc-tag{background:#FFC21A;color:#120A0B}
+.sc-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.sc-list li{background:#FFFFFF;border:1px solid #F3D3D8;border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.6}
+.sc-list strong{font-size:18px;color:#C8102E}

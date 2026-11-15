@@ -21,7 +21,7 @@ export default function Bento() {
 {"AWARD"}
 </span>
 </a>
-<a href="#partner" className="card" style={{ position: "relative", borderRadius: "24px", overflow: "hidden", display: "flex", alignItems: "flex-end", color: "#FFFFFF", background: "#2A1B1E" }}>
+<a href="/vbac_next/mou" className="card" style={{ position: "relative", borderRadius: "24px", overflow: "hidden", display: "flex", alignItems: "flex-end", color: "#FFFFFF", background: "#2A1B1E" }}>
 <img src="/vbac_next/images/experiment.jpg" alt="ความร่วมมือ" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
 <div aria-hidden="true" style={{ position: "absolute", inset: "0", background: "linear-gradient(to top, rgba(18,10,11,.8), rgba(18,10,11,0) 55%)" }}>
 </div>
