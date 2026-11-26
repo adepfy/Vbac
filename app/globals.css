@@ -652,3 +652,10 @@ html{scroll-behavior:smooth}
   .hm-programs{grid-template-columns:1fr 1fr;gap:10px}.hm-programs a{padding:16px}.hm-programs strong{font-size:16px}.hm-pen{display:none}
   .hm-news-grid{grid-template-columns:1fr}.hm-idols{grid-template-columns:1fr}
 }
+.ab-qs-lead{margin:-6px 0 16px}
+.ab-qs{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.ab-qs li{background:#FFFFFF;border:1px solid #F3D3D8;border-radius:18px;padding:14px 16px;display:flex;gap:14px;align-items:center}
+.ab-qs li>span{width:50px;height:50px;flex-shrink:0;border-radius:14px;background:#C8102E;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px}
+.ab-qs div{display:flex;flex-direction:column;min-width:0}
+.ab-qs strong{font-size:16px;font-weight:600}
+.ab-qs small{font-size:13px;color:#6B5F5A}

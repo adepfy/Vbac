@@ -6,6 +6,7 @@ import PageHero from '@/components/PageHero';
 import SectionTitle from '@/components/SectionTitle';
 import Cta from '@/components/Cta';
 import { getAbout, getContactPersons, getExecutives } from '@/lib/content';
+import { quotients } from '@/data/site';
 import {
   FOUNDED_BE, MAP_EMBED, MAP_LINK, colors, facts, history, missions, pillars, symbol, travel, tree, vision,
 } from '@/lib/about-content';
@@ -125,6 +126,22 @@ export default async function AboutPage() {
                 <p>{m}</p>
               </div>
             ))}
+          </div>
+          {/* ย้ายมาจากหน้าแรกเดิม */}
+          <div className="ab-wrap">
+            <h3 className="ab-subhead">สอน Gen Z และ Gen Alpha ครบ 7 ด้าน</h3>
+            <p className="ab-body ab-qs-lead">ไม่ใช่แค่เก่งวิชาการ แต่พร้อมใช้ชีวิตและทำงานในโลกจริง</p>
+            <ul className="ab-qs">
+              {quotients.map((q) => (
+                <li key={q.code}>
+                  <span>{q.code}</span>
+                  <div>
+                    <strong>{q.th}</strong>
+                    <small>{q.en}</small>
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
@@ -247,7 +264,7 @@ export default async function AboutPage() {
           )}
         </section>
 
-        <Cta />
+        <Cta line={about.line} />
       </main>
       <Footer about={about} />
     </div>
